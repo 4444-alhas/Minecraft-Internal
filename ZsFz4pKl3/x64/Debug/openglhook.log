@@ -1,0 +1,5 @@
+﻿  main.cpp
+Detours64.lib(detours.obj) : warning LNK4099: PDB 'detours.pdb', 'Detours64.lib(detours.obj)' ile veya 'C:\Users\alhas\Downloads\Minecraft-internal-main\Minecraft-internal-main\x64\Debug\detours.pdb' üzerinde bulunamadı; nesne, hata ayıklama bilgileri yokmuş gibi bağlanıyor
+Detours64.lib(modules.obj) : warning LNK4099: PDB 'detours.pdb', 'Detours64.lib(modules.obj)' ile veya 'C:\Users\alhas\Downloads\Minecraft-internal-main\Minecraft-internal-main\x64\Debug\detours.pdb' üzerinde bulunamadı; nesne, hata ayıklama bilgileri yokmuş gibi bağlanıyor
+Detours64.lib(disasm.obj) : warning LNK4099: PDB 'detours.pdb', 'Detours64.lib(disasm.obj)' ile veya 'C:\Users\alhas\Downloads\Minecraft-internal-main\Minecraft-internal-main\x64\Debug\detours.pdb' üzerinde bulunamadı; nesne, hata ayıklama bilgileri yokmuş gibi bağlanıyor
+  openglhook.vcxproj -> C:\Users\alhas\Downloads\Minecraft-internal-main\Minecraft-internal-main\x64\Debug\ZsFz4pKl3.dll
